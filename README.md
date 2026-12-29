@@ -1,16 +1,18 @@
-## Hi there 👋
+# BuildWithRokeebat — AI Apps & Automation Studio
 
-<!--
-**buildwithrokeebat/buildwithrokeebat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+We help service businesses and startups turn missed calls and enquiries into booked appointments.
 
-Here are some ideas to get you started:
+Led by Rokeebat, we build:
+- 📱 Mobile apps (Flutter) — booking apps, customer apps, MVPs
+- 🤖 AI chatbots for websites and WhatsApp
+- 📞 AI voice agents that answer calls and book appointments
+- ⚙️ Business automation — reminders, follow-ups, lead capture, CRM updates
+- 🖥️ Software & dashboards for managing bookings and customers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building
+- AI appointment-booking assistant
+- Missed-call follow-up automation (n8n)
+- Flutter booking app with notifications and admin view
+
+## Work with us
+Open to freelance projects with service businesses and startups in the US, UK, Canada, Europe, Australia, and the Gulf.
