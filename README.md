@@ -16,3 +16,7 @@ Led by Rokeebat, we build:
 
 ## Work with us
 Open to freelance projects with service businesses and startups in the US, UK, Canada, Europe, Australia, and the Gulf.
+
+- Fiverr profile: [digit_solut1on on Fiverr](https://www.fiverr.com/digit_solut1on)
+- AI voice agent gig: [Build an AI voice agent to answer calls and book appointments](https://www.fiverr.com/digit_solut1on/build-an-ai-voice-agent-to-answer-calls-and-book-appointments-for-your-business)
+- Missed-call text-back gig: [Set up missed-call text-back and lead follow-up for contractors](https://www.fiverr.com/digit_solut1on/set-up-missed-call-text-back-and-lead-follow-up-for-contractors)
